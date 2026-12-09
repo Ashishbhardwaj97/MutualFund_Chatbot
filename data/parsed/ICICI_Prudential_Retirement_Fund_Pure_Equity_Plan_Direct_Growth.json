@@ -1,8 +1,8 @@
 {
     "fund_name": "ICICI Prudential Retirement Fund Pure Equity Plan Direct Growth",
     "source_url": "https://groww.in/mutual-funds/icici-prudential-retirement-fund-pure-equity-plan-direct-growth",
-    "nav": 40.37,
-    "fund_size": 2071.31,
+    "nav": 40.24,
+    "fund_size": 2309.53,
     "expense_ratio": 0.92,
     "exit_load": "Nil",
     "min_sip": 100.0,
@@ -46,12 +46,12 @@
             "tenure": "Not Specified"
         },
         {
-            "name": "Prashant Jain",
+            "name": "Alok Singh",
             "experience": "Not Specified",
             "tenure": "Not Specified"
         },
         {
-            "name": "Alok Singh",
+            "name": "Prashant Jain",
             "experience": "Not Specified",
             "tenure": "Not Specified"
         },
@@ -62,5 +62,5 @@
         }
     ],
     "objective": "The scheme seeks to generate long-term capital appreciation and income generation to investors from a portfolio that is predominantly invested in equity and equity related securities.",
-    "last_scraped_date": "2026-12-08"
+    "last_scraped_date": "2026-12-09"
 }
