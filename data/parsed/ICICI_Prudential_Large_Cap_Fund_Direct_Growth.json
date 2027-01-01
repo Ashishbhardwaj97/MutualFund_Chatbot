@@ -1,7 +1,7 @@
 {
     "fund_name": "ICICI Prudential Large Cap Fund Direct Growth",
     "source_url": "https://groww.in/mutual-funds/icici-prudential-large-cap-fund-direct-growth",
-    "nav": 122.66,
+    "nav": 123.6,
     "fund_size": 83737.79,
     "expense_ratio": 1.0,
     "exit_load": "Exit load of 1%, if redeemed within 1 month.",
@@ -66,7 +66,7 @@
             "tenure": "Not Specified"
         },
         {
-            "name": "Harish Zaveri",
+            "name": "Bharat Lahoti",
             "experience": "Not Specified",
             "tenure": "Not Specified"
         },
@@ -77,5 +77,5 @@
         }
     ],
     "objective": "The scheme seeks to generate long term capital appreciation and income distribution to investors from a portfolio that is predominantly invested in equity and equity related securities of large cap companies.",
-    "last_scraped_date": "2026-12-31"
+    "last_scraped_date": "2027-01-01"
 }
